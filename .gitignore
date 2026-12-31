@@ -1,0 +1,21 @@
+# Windows download metadata
+*:Zone.Identifier
+
+# Operating system files and installers
+.DS_Store
+Thumbs.db
+desktop.ini
+*.exe
+
+# KiCad local preferences, locks and cache
+*.kicad_prl
+~*.lck
+fp-info-cache
+
+# KiCad backups and recovery files
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+\#auto_saved_files\#
