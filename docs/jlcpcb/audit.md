@@ -49,4 +49,4 @@ kicad-cli sch erc --exit-code-violations -o /tmp/breakout-erc.rpt *.kicad_sch
 kicad-cli pcb drc --refill-zones --schematic-parity --exit-code-violations -o /tmp/breakout-drc.rpt *.kicad_pcb
 ```
 
-Inspect the plotted artwork separately. KiCad’s text checks do not cover graphic line widths. The [socket locating hole, physical module fit and assembly tooling plan](assembly.md) remain open for production review.
+Inspect the plotted artwork separately. KiCad’s text checks do not cover graphic line widths. The updated T-HaLow J1 matches the [2199230 drawing](../datasheets/C590859-2199230-3/2199230-B3.pdf) and supplier pad positions. The 1.60 mm right hole supersedes the original 1.80 mm hole on this carrier only. Review [hole tolerances, physical fit and tooling](assembly.md) before ordering.

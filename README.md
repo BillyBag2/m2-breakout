@@ -12,6 +12,7 @@ A M.2 2280 form factor module with a B-Key edge connector, it provides a range o
 * [LilygoT-HaLow P4](https://lilygo.cc/products/t-halow-p4)
 * [Xinyuan-LilyGO/T-Halow-P4](https://github.com/Xinyuan-LilyGO/T-Halow-P4)
 * [T-HaLow P4 Wiki](https://wiki.lilygo.cc/products/t-halow-series/t-halow-p4/)
+* [Module schematic and ESP32-C6 programming notes](docs/datasheets/T-HaLow_P4/README.md)
 
 ![T-HaLow P4](./docs/datasheets/T-HaLow_P4/images/8b70940d50dff0b30ca593a2c67125cd.avif)
 
