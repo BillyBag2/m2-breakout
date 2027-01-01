@@ -2,7 +2,7 @@
 (generator "eeschema")
 (uuid "6aeaa06d-0a4d-53fe-a610-7a981d6a52f6")
 (paper "A4")
-(title_block(title "T-HaLow P4 / P5 breakout  -  module V0.2")
+(title_block(title "T-HaLow P4 / M.2 breakout  -  module V0.2")
 (rev "A"))
 (lib_symbols (symbol "Breakout:Power_1x04" (in_bom yes)(on_board yes)(property "Reference" "J" (at 0 11.43 0)(effects(font(size 1.27 1.27))))(property "Value" "Power_1x04" (at 0 8.89 0)(effects(font(size 1.27 1.27))))(symbol "Power_1x04_1_1"(rectangle(start -5.08 6.35)(end 5.08 -5.08)(stroke(width 0.254)(type default))(fill(type background)))(pin passive line(at 10.16 5.08 180)(length 5.08)(name "~"(effects(font(size 1 1))))(number "1"(effects(font(size 1.1 1.1)))))(pin passive line(at 10.16 2.54 180)(length 5.08)(name "~"(effects(font(size 1 1))))(number "2"(effects(font(size 1.1 1.1)))))(pin passive line(at 10.16 0.0 180)(length 5.08)(name "~"(effects(font(size 1 1))))(number "3"(effects(font(size 1.1 1.1)))))(pin passive line(at 10.16 -2.54 180)(length 5.08)(name "~"(effects(font(size 1 1))))(number "4"(effects(font(size 1.1 1.1)))))))
 (symbol "Breakout:M2_Key_B" (in_bom yes)
@@ -299,14 +299,14 @@
 (stroke(width 0.254)
 (type default))
 (fill(type background)))))
-(symbol "Breakout:Odd_1x30" (in_bom yes)
+(symbol "Breakout:Odd_1x29" (in_bom yes)
 (on_board yes)
 (property "Reference" "J" (at 0 50.8 0)
 (effects(font(size 1.27 1.27))))
-(property "Value" "Odd_1x30" (at 0 48.26 0)
+(property "Value" "Odd_1x29" (at 0 48.26 0)
 (effects(font(size 1.27 1.27))))
-(symbol "Odd_1x30_1_1" (rectangle(start -5.08 45.72)
-(end 5.08 -35.56)
+(symbol "Odd_1x29_1_1" (rectangle(start -5.08 45.72)
+(end 5.08 -33.02)
 (stroke(width 0.254)
 (type default))
 (fill(type background)))
@@ -426,10 +426,7 @@
 (length 5.08)
 (name "~"(effects(font(size 1 1))))
 (number "29"(effects(font(size 1.1 1.1)))))
-(pin passive line(at 10.16 -33.019999999999996 180)
-(length 5.08)
-(name "~"(effects(font(size 1 1))))
-(number "30"(effects(font(size 1.1 1.1)))))
+
 ))
 (symbol "Breakout:Even_1x29" (in_bom yes)
 (on_board yes)
@@ -583,8 +580,6 @@
 (wire(pts(xy 160.02 132.08)(xy 165.1 132.08))(stroke(width 0)(type default))(uuid "a52ad500-0d95-4aaa-8f32-bef1c79c061f"))(label "VBAT" (at 165.1 132.08 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "a9426c3d-a38e-4fb2-9549-6d4dfd9f3401"))
 (wire(pts(xy 100.33 132.08)(xy 119.38 132.08))(stroke(width 0)(type default))(uuid "6dbb1706-30e8-42d7-b056-95b2f2ae529b"))(label "VBUS" (at 100.33 132.08 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "81b4271e-7b91-4277-8d75-d03571726fc5"))
 (wire(pts(xy 160.02 129.54)(xy 165.1 129.54))(stroke(width 0)(type default))(uuid "b5200968-dbf7-40ec-b9e1-4c7ee308d26b"))(label "VBAT" (at 165.1 129.54 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "7a0b71cb-7c8b-4e87-90ea-43be65bf807d"))
-(wire(pts(xy 60.96 129.54)(xy 73.66 129.54))(stroke(width 0)(type default))(uuid "93aa1a96-04f6-4a51-b9fb-80974d8b914a"))
-(label "GND" (at 73.66 129.54 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "0983f3fa-f9ff-44c8-a9e1-ea7d493f54db"))
 (wire(pts(xy 100.33 129.54)(xy 119.38 129.54))(stroke(width 0)(type default))(uuid "5adf0dc3-6b4f-4ff1-a313-1303ea9c00af"))(label "VBUS" (at 100.33 129.54 0)(effects(font(size 1.27 1.27))(justify left bottom))(uuid "5878b0e1-3a41-4767-a482-8ef9b493d0a9"))
 (wire(pts(xy 160.02 127.0)
 (xy 218.44 127.0))
@@ -1143,7 +1138,7 @@
 (hide yes)))
 (instances(project "t-halow"(path "/6aeaa06d-0a4d-53fe-a610-7a981d6a52f6"(reference "H1")
 (unit 1)))))
-(symbol(lib_id "Breakout:Odd_1x30")
+(symbol(lib_id "Breakout:Odd_1x29")
 (at 50.8 96.52 0)
 (unit 1)
 (in_bom yes)
@@ -1151,15 +1146,15 @@
 (uuid "752519b2-184e-5235-8b39-651996e49e3b")
 (property "Reference" "J2" (at 50.8 45.72 0)
 (effects(font(size 1.27 1.27))))
-(property "Value" "Odd_1x30" (at 50.8 48.26 0)
+(property "Value" "Odd_1x29" (at 50.8 48.26 0)
 (effects(font(size 1.27 1.27))))
-(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x30_P2.54mm_Vertical" (at 50.8 96.52 0)
+(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x29_P2.54mm_Vertical" (at 50.8 96.52 0)
 (effects(font(size 1.27 1.27))
 (hide yes)))
 (property "Manufacturer" "WingTAT" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
-(property "MPN" "2011-1X30G00SB" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
-(property "LCSC Part #" "C49569653" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
-(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C49569653" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
+(property "MPN" "2011-1X29G00SB" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
+(property "LCSC Part #" "C49569652" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
+(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C49569652" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
 (property "Assembly" "Through-hole" (at 50.8 45.72 0)(effects(font(size 1.27 1.27))(hide yes)))
 (instances(project "t-halow"(path "/6aeaa06d-0a4d-53fe-a610-7a981d6a52f6"(reference "J2")
 (unit 1)))))
@@ -1184,73 +1179,73 @@
 (instances(project "t-halow"(path "/6aeaa06d-0a4d-53fe-a610-7a981d6a52f6"(reference "J3")
 (unit 1)))))
 (sheet_instances(path "/"(page "1")))
-(text "GPIO48" (exclude_from_sim no)(at 195.72 115.89 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO48/RXER" (exclude_from_sim no)(at 195.72 115.89 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO47" (exclude_from_sim no)(at 96.66 115.89 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO47/RXD1" (exclude_from_sim no)(at 96.66 115.89 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO46" (exclude_from_sim no)(at 195.72 113.35 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO46/RXD0" (exclude_from_sim no)(at 195.72 113.35 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO45" (exclude_from_sim no)(at 96.66 113.35 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO45/CRS_DV" (exclude_from_sim no)(at 96.66 113.35 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO5" (exclude_from_sim no)(at 195.72 105.72999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO5/TDO" (exclude_from_sim no)(at 195.72 105.72999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO4" (exclude_from_sim no)(at 96.66 105.72999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO4/TMS" (exclude_from_sim no)(at 96.66 105.72999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO3" (exclude_from_sim no)(at 195.72 100.64999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO3/TDI" (exclude_from_sim no)(at 195.72 100.64999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO2" (exclude_from_sim no)(at 96.66 100.64999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO2/TCK" (exclude_from_sim no)(at 96.66 100.64999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO36" (exclude_from_sim no)(at 195.72 95.57 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO36/TXER" (exclude_from_sim no)(at 195.72 95.57 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO33" (exclude_from_sim no)(at 96.66 93.02999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO33/TXEN" (exclude_from_sim no)(at 96.66 93.02999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO32" (exclude_from_sim no)(at 195.72 87.95 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO32/REFCLK" (exclude_from_sim no)(at 195.72 87.95 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO23" (exclude_from_sim no)(at 96.66 70.17 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO23/REF50M" (exclude_from_sim no)(at 96.66 70.17 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO22" (exclude_from_sim no)(at 195.72 65.08999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO22/ADC1_6" (exclude_from_sim no)(at 195.72 65.08999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO21" (exclude_from_sim no)(at 96.66 65.08999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO21/ADC1_5" (exclude_from_sim no)(at 96.66 65.08999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO20" (exclude_from_sim no)(at 195.72 60.00999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO20/ADC1_4" (exclude_from_sim no)(at 195.72 60.00999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO9" (exclude_from_sim no)(at 96.66 60.00999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO9/SPI2_CLK" (exclude_from_sim no)(at 96.66 60.00999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO10" (exclude_from_sim no)(at 195.72 57.46999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO10/SPI2_MISO" (exclude_from_sim no)(at 195.72 57.46999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO11" (exclude_from_sim no)(at 96.66 57.46999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO11/SPI2_WP" (exclude_from_sim no)(at 96.66 57.46999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO52" (exclude_from_sim no)(at 195.72 123.50999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO52/RXD0" (exclude_from_sim no)(at 195.72 123.50999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO51" (exclude_from_sim no)(at 96.66 123.50999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO51/CRS_DV" (exclude_from_sim no)(at 96.66 123.50999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO50" (exclude_from_sim no)(at 195.72 120.97 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO50/REFCLK" (exclude_from_sim no)(at 195.72 120.97 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO49" (exclude_from_sim no)(at 96.66 120.97 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO49/TXEN" (exclude_from_sim no)(at 96.66 120.97 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO7" (exclude_from_sim no)(at 195.72 108.27 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO7/SPI2_CS" (exclude_from_sim no)(at 195.72 108.27 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO8" (exclude_from_sim no)(at 96.66 108.27 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO8/SPI2_MOSI" (exclude_from_sim no)(at 96.66 108.27 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO35" (exclude_from_sim no)(at 96.66 95.57 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO35/TXD1" (exclude_from_sim no)(at 96.66 95.57 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO34" (exclude_from_sim no)(at 195.72 93.02999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO34/TXD0" (exclude_from_sim no)(at 195.72 93.02999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO31" (exclude_from_sim no)(at 96.66 87.95 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO31/RXER" (exclude_from_sim no)(at 96.66 87.95 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO30" (exclude_from_sim no)(at 195.72 85.41 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO30/RXD1" (exclude_from_sim no)(at 195.72 85.41 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO29" (exclude_from_sim no)(at 96.66 85.41 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO29/RXD0" (exclude_from_sim no)(at 96.66 85.41 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO28" (exclude_from_sim no)(at 195.72 80.33 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO28/CRS_DV" (exclude_from_sim no)(at 195.72 80.33 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO27" (exclude_from_sim no)(at 96.66 80.33 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO27/FS_D+" (exclude_from_sim no)(at 96.66 80.33 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO26" (exclude_from_sim no)(at 195.72 77.78999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO26/FS_D-" (exclude_from_sim no)(at 195.72 77.78999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO25" (exclude_from_sim no)(at 96.66 77.78999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO25/JTAG_D+" (exclude_from_sim no)(at 96.66 77.78999999999999 0)(effects(font(size 1.27 1.27))(justify left)))
 
-(text "GPIO24" (exclude_from_sim no)(at 195.72 72.71 0)(effects(font(size 1.27 1.27))(justify left)))
+(text "GPIO24/JTAG_D-" (exclude_from_sim no)(at 195.72 72.71 0)(effects(font(size 1.27 1.27))(justify left)))
 
 (text "DP" (exclude_from_sim no)(at 96.66 72.71 0)(effects(font(size 1.27 1.27))(justify left)))
 
