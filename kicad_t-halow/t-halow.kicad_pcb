@@ -34,6 +34,7 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(aux_axis_origin 107 169)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -115,7 +116,35 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "WingTAT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e5efc8e-8fdf-456a-9623-70c054728a53")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "MPN" "2011-1X29G00SB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d24c75d9-833a-4644-8098-766e573e9dd6")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "LCSC Part #" "C49569652"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cffb203b-85ff-4580-9257-9856680a8525")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Assembly" "Through-hole"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33679222-bccf-4b92-8731-61f20fe97496")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C49569652"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -696,7 +725,35 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "WingTAT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b2c6663-4db1-4b6f-a61b-c733946546f2")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "MPN" "2011-1X30G00SB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "596b02cd-89ad-43c8-961c-953f96186850")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "LCSC Part #" "C49569653"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa219065-bb2a-477e-8bf5-31c1f4db867a")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Assembly" "Through-hole"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eaf5a13a-615c-412f-988f-bf1479ca8393")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C49569653"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1176,7 +1233,35 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "TE Connectivity"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49079381-aacb-474b-91b7-607145094638")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "MPN" "2199119-3"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a34517d8-8e10-4d2c-99b1-fd5d83313c84")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "LCSC Part #" "C590866"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4ab873b-ac8f-40eb-886a-c74aa587c08f")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Assembly" "SMT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2835314-2784-4f0a-8ba1-1af920a2ef11")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Datasheet" "https://www.te.com/en/product-2199119-3.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2010,7 +2095,35 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Manufacturer" "WingTAT"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6234b9dd-2557-40af-9140-3cc1ab005d51")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "MPN" "2011-1X04G00SB"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36ac5027-265a-4957-acb9-492c230bec93")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "LCSC Part #" "C49569627"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68e52da6-0509-431a-8d80-1bbe252f5750")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Assembly" "Through-hole"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d14c6876-1172-460a-adf4-13439c3b5ea5")
+			(effects (font (size 1 1) (thickness 0.15)))
+		)
+		(property "Datasheet" "https://pcbparts.dev/mcp/datasheet/C49569627"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)

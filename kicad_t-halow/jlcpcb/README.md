@@ -1,0 +1,24 @@
+# T-HaLow P4 breakout assembly
+
+## Before ordering
+
+* Confirm the J1 locating holes with the assembler. The KiCad TE footprint uses 1.1 and 1.8 mm non-plated holes on 20 mm centres. The supplier's C590866 library uses 1.1 and 1.6 mm. The positions match. Check the larger hole against the [TE 2199119-3 drawing](https://www.te.com/en/product-2199119-3.html) and ask JLCPCB to confirm fit.
+* Verify module clearance and the H1 standoff against the actual T-HaLow board. H1 is a 2.2 mm plated hole 79.75 mm from the socket footprint origin toward the far end of the board. The mounting hardware and module are supplied separately.
+* This is a prototype breakout. The USB data lines run to opposite headers and are not a controlled-impedance differential pair.
+
+## JLCPCB upload
+
+* Upload [the fabrication ZIP](t-halow-gerbers.zip) for 10 individual 66 × 111 mm boards, two layers, 1.6 mm FR-4, 1 oz copper. Select top-side Economic PCBA if available. Include through-hole assembly.
+* Upload [BOM.csv](BOM.csv) and [CPL.csv](CPL.csv) separately. Each describes one board. Do not multiply the placements by ten. Check all four LCSC numbers and confirm all three headers are included for soldering.
+* Compare the placement preview with [the board render](../preview.png). With the title at the top, the B-key socket opens toward H1. The small peg is on the left. J2 is the left 30-pin strip, J3 the right 29-pin strip and J4 the four-pin strip immediately left of the socket. All header pin 1 pads are at the top. J4 runs VBUS, VDD3V3, GND, VBAT from top to bottom.
+* Check the quoted price and stock before approval. [JLCPCB's KiCad upload guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad) explains the import process.
+
+## Pricing for ten boards
+
+[Live JLCPCB lookup, 31 December 2026](cost-10.csv) gives USD 13.608 for the 40 connectors before any production overage. All four parts were Extended and Economic eligible at lookup. The three WingTAT headers share a [family drawing](https://pcbparts.dev/mcp/datasheet/C49569652).
+
+An illustrative Economic assembly estimate using the [published fee table](https://jlcpcb.com/help/article/pcb-assembly-price) is USD 50.61 including components, assuming USD 8.18 setup, 1.53 stencil, 3.58 hand-soldering labour, four loading fees at 3.07, 690 SMT joints at 0.0016 and 630 manual joints at 0.0164. Actual loading fees, assembly process and minimum charges depend on checkout. Excludes bare boards, extra parts, shipping, taxes and hardware.
+
+## Export notes
+
+KiCad 10 checks passed for this revision. The fabrication and placement files share a bottom-left origin in millimetres. Header placements use the midpoint of the first and last pins, with 270° rotation relative to the supplier library. J1 uses 0°. All 69 paste apertures and 63 header holes matched the transformed library pad centres within 0.015 mm. Re-export and recheck after any design or part change. A raw KiCad position export uses the pin 1 origin on these headers.
