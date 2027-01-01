@@ -10,7 +10,7 @@ Rechecked both projects on 1 January 2027 with KiCad 10.0.9 after updating the d
 | Unconnected items / schematic mismatches | 0 / 0 | 0 / 0 |
 | Minimum routed track width | 0.20 mm | 0.20 mm |
 | Smallest gap between component drill edges | 1.54 mm | 0.805 mm |
-| Via count | 0 | 78 |
+| Via count | 0 | 80 |
 | Smallest gap between via drill edges | N/A | 0.568 mm |
 | Header drill / pad diameter | 1.00 / 1.70 mm | 1.00 / 1.70 mm |
 | Labels corrected | 134 | 155 |
@@ -20,7 +20,7 @@ Rechecked both projects on 1 January 2027 with KiCad 10.0.9 after updating the d
 
 The [before and after CSV](silkscreen.csv) records each corrected label once. Generic pin numbers on both faces now use 1.00 mm height with the original 0.152 mm strokes. T-HaLow uses 1.00 mm height and 0.15 mm strokes for the affected labels. Both projects reference [local connector footprints](../../libraries/README.md) with 0.15 mm front legend lines.
 
-The regenerated T-HaLow ZIP has a minimum front legend line aperture of 0.15 mm. The USB-C UART revision adds J5 shield slots and locating holes, plus J6 and the UART circuitry. The placement check matched 66 header holes and 116 distinct paste positions. The open JP2 link has no paste. Review the [supplier placement corrections](../../kicad_t-halow/jlcpcb/README.md#export-notes) before ordering.
+The regenerated T-HaLow ZIP has a minimum front legend line aperture of 0.15 mm. The USB-C UART revision adds J5 shield slots and locating holes, plus J6 and the UART circuitry. The placement check matched 68 header holes (66 fitted and two unpopulated at JP4) and 116 distinct paste positions. JP2 and JP3 have no paste. Two 0.40 mm drilled vias route the optional VBUS feed on the bottom layer under J1. Review the [supplier placement corrections](../../kicad_t-halow/jlcpcb/README.md#export-notes) before ordering.
 
 ## Saved project rules
 

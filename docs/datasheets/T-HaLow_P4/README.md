@@ -21,7 +21,7 @@ The P4 controls C6 reset. The schematic shows no direct P4 connection to C6_BOOT
 
 ## Carrier USB-C UART
 
-The [carrier](../../../kicad_t-halow/preview.png) has a dedicated USB-C port J5 at the top right. It powers the [CH340C](../C84681-CH340C/) through a [3.3 V regulator](../C82942-ME6211C33M5G-N/). Its USB data and supply rails are separate from the M.2 signals. Ground is shared.
+The [carrier](../../../kicad_t-halow/preview.png) has a dedicated USB-C port J5 at the top right. It powers the [CH340C](../C84681-CH340C/) through a [3.3 V regulator](../C82942-ME6211C33M5G-N/). USB data stays on the adapter. Ground is shared. Both power links are open by default.
 
 Use a straight 2.54 mm cable between J6 and the module’s JP1 pins 10–13. The two rows run in the same order. The PCB already crosses TX and RX through 1 kΩ series resistors. With the title upright, the top pin on J6 is RX.
 
@@ -32,9 +32,21 @@ Use a straight 2.54 mm cable between J6 and the module’s JP1 pins 10–13. The
 | 2 3V3 | 11 VDD3V3 | Optional power via JP2 |
 | 1 GND (square pad) | 10 GND | Common return |
 
-**Leave JP2 open for normal use.** Power the module separately and use a USB data cable at J5. With JP2 open, J6 pin 2 can still be live from the module through the cable. The link disconnects only the adapter supply. Avoid driving an unpowered target through the UART.
+**Leave JP2 and JP3 open for normal use.** Power the module separately and use a USB data cable at J5. With JP2 open, J6 pin 2 can still be live from the module through the cable. JP2 disconnects only the adapter’s 3.3 V output. Avoid driving an unpowered target through the UART.
 
-To supply a small 3.3 V load, disconnect power and bridge the two exposed pads marked `3V3 LINK` with solder. Remove the bridge with solder wick to reopen it. There is no reverse-current blocking. Never bridge two active supplies. The regulator’s available current depends on USB power and heat dissipation. Operation of the entire T-HaLow board from this link has not been verified.
+To supply a small 3.3 V load, disconnect power and bridge the two exposed JP2 pads marked `3V3` with solder. Remove the bridge with solder wick to reopen it. There is no reverse-current blocking. Never bridge two active supplies. The regulator’s available current depends on USB power and heat dissipation. Operation of the entire T-HaLow board from this link has not been verified.
+
+### Optional 5 V feed from J5
+
+JP3 straddles the bottom edge of the UART box below `SHARED GND`. Its upper pad is `USB 5V` from J5. Its lower pad is `VBUS` on J4 pin 1 and M.2 pins 7 and 9. See the [carrier schematic](../../../kicad_t-halow/schematic.pdf) and sheets 2 and 5 of the [module schematic](T-Halow-P4%20V0.2.PDF).
+
+JP4 is an optional two-pin header immediately to the right of JP3, wired in parallel. It ships unpopulated. For a removable link, leave JP3 open and fit a vertical 2.54 mm (0.1 inch) header. Pin 1 (square) is USB 5V and pin 2 is VBUS. With power disconnected, fit a shunt to connect the rails or remove it to disconnect them. A soldered JP3 bypasses the shunt.
+
+**With JP3 bridged or a shunt on JP4, use J5 as the only VBUS source.** The connection works in both directions without reverse-current protection. Leave the module’s USB-C port unplugged, disconnect external power from J4 VBUS and keep JP2 open. Verify that the USB source supports the combined adapter, module and charging load.
+
+With all power disconnected, bridge the two JP3 pads with solder to enable the feed. Remove the solder with wick and check for an open circuit before reconnecting separate supplies.
+
+### Programming
 
 The adapter has no automatic boot or reset control. For recovery, use the test points below.
 

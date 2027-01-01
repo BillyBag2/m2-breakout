@@ -11,7 +11,7 @@
 * Upload [the fabrication ZIP](t-halow-gerbers.zip) for 10 individual 76.16 × 111 mm boards, two layers, 1.6 mm FR-4, 1 oz copper. Select top-side Economic PCBA if available. Include through-hole assembly.
 * Upload [BOM.csv](BOM.csv) and [CPL.csv](CPL.csv) separately. Each describes one board. Do not multiply the placements by ten. Check 15 placements and ten distinct LCSC numbers. Confirm all four headers are included for soldering.
 * Compare the placement preview with [the board render](../preview.png). With the title at the top, the B-key socket opens toward H1. The small peg is on the left. J2 (left) and J3 (right) are aligned 29-pin strips with 71.12 mm between rows. J4 is the four-pin strip immediately left of the socket. J2, J3 and J4 have pin 1 at the top. J4 runs VBUS, VDD3V3, GND, VBAT from top to bottom.
-* J5 faces out of the top edge. Check its two pegs, four shield slots and rear solder tails. U1 and U2 have pin 1 at the upper right. J6 has pin 1 (GND) at the bottom. Leave JP2 unpopulated, open and free of paste. See [UART wiring](../../docs/datasheets/T-HaLow_P4/README.md#carrier-usb-c-uart).
+* J5 faces out of the top edge. Check its two pegs, four shield slots and rear solder tails. U1 and U2 have pin 1 at the upper right. J6 has pin 1 (GND) at the bottom. Leave the two JP4 holes empty. Leave JP2 and JP3 unpopulated, open and free of paste. See [UART wiring](../../docs/datasheets/T-HaLow_P4/README.md#carrier-usb-c-uart).
 * Check the quoted price and stock before approval. [JLCPCB's KiCad upload guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad) explains the import process.
 
 ## Pricing for ten boards
@@ -20,7 +20,7 @@ The [parts estimate](cost-10.csv) totals USD 22.53 for ten boards. The USB adapt
 
 ## Export notes
 
-Gerbers, drills and placements use the lower-left plot origin in millimetres. The package contains 66 header holes and 116 distinct paste positions including 69 at J1 and 12 at J5. H1 and JP2 are excluded from the BOM and placements.
+Gerbers, drills and placements use the lower-left plot origin in millimetres. The package contains 68 header holes (66 fitted and two unpopulated at JP4) and 116 distinct paste positions including 69 at J1 and 12 at J5. H1, JP2, JP3 and JP4 are excluded from the BOM and placements.
 
 * Use the midpoint of each header strip. The supplier rotations are 270° for J2–J4 and 90° for J6. J1 uses 0°.
 * J5 uses 180° and the supplier origin at X 61.00, Y 106.40. This is 1.41 mm toward the board interior from the KiCad footprint origin. Check the mechanical features in the assembler preview.

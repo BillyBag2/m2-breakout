@@ -9,6 +9,8 @@ The aim of this project is to develop an M.2 B-Key breakout board that provides 
 The first candidate is a Lilygo T-HaLow P4 module.
 A M.2 2280 form factor module with a B-Key edge connector, it provides a range of interfaces.
 
+* [Carrier schematic (PDF)](kicad_t-halow/schematic.pdf)
+* [Board preview](kicad_t-halow/preview.png) and [3D assembly preview](kicad_t-halow/assembly.png)
 * [LilygoT-HaLow P4](https://lilygo.cc/products/t-halow-p4)
 * [Xinyuan-LilyGO/T-Halow-P4](https://github.com/Xinyuan-LilyGO/T-Halow-P4)
 * [T-HaLow P4 Wiki](https://wiki.lilygo.cc/products/t-halow-series/t-halow-p4/)

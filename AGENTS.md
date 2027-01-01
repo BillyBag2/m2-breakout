@@ -5,6 +5,7 @@
 * Describe left and right from the component side with the title at the top. Keep J1 and H1 on the same module centreline. Check header and silkscreen clearance against the installed 22 mm wide module.
 * On the T-HaLow board, J2 and J3 are aligned 29-pin headers. J4 carries the separate power rails and ground. Keep the pin numbers, signal names and GPIO labels on the component side.
 * After layout edits, refill zones and run KiCad ERC and PCB DRC with schematic parity. Inspect the preview and check that the pinout still matches the pads.
+* Keep the T-HaLow design previews in `kicad_t-halow/`. After schematic edits, run `kicad-cli sch export pdf -o schematic.pdf t-halow.kicad_sch` from that directory and inspect the PDF for clipped or overlapping labels. After PCB edits, refresh both the front view (`preview.png`) and angled view (`assembly.png`).
 * Keep manufacturing files consistent with the design. Follow the [JLCPCB export notes](kicad_t-halow/jlcpcb/README.md), including header centroid corrections, and compare the CPL against the exported paste and drill coordinates.
 * Use asterisks for Markdown lists. Keep component datasheets under `docs/datasheets/<LCSC>-<MPN>/` with a short README.
 
