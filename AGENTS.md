@@ -11,7 +11,8 @@
 
 ## JLCPCB checks for both projects
 
-* Follow [the fabrication guide](docs/jlcpcb/fabrication.md) for the two-layer, 1 oz process. Keep the project rules and matching `.kicad_dru` files together. Check any proposed exceptions against the actual board options.
+* Follow [the fabrication guide](docs/jlcpcb/fabrication.md) for the generic two-layer board and the four-layer T-HaLow board. Include In1.Cu and In2.Cu in T-HaLow fabrication exports. Preserve the In2.Cu ground reference beneath the native USB pairs and keep the six header links normally open. Keep the project rules and matching `.kicad_dru` files together. Check any proposed exceptions against the actual board options.
+* For T-HaLow USB edits, preserve the paired _P and _N labels, class assignments and 90 Ω profile. Keep the .kicad_dru limits and [USB routing table](kicad_t-halow/USB.md#kicad-routing-constraints) in sync. Check the 0.20 mm width and 0.30 mm gap on long runs manually after routing. Reconfirm impedance with the fabricator if the stack or geometry changes.
 * Use at least 1.00 mm legend height, 0.15 mm strokes and 0.15 mm pad-to-silk clearance. Inspect pin 1 marks, footprint outlines and plotted text after solder mask subtraction. KiCad’s text rule misses thin graphic lines.
 * Use the shared [Breakout footprints](libraries/README.md) through each project’s `fp-lib-table`. Stock connector footprints can restore 0.12 mm lines. Check both boards after changing a shared footprint.
 * Keep component drill spacing and plated annulus checks separate from via rules. Check the part drawing before changing locating holes. H1 and J1 holes are not assembly tooling holes.

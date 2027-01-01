@@ -19,6 +19,8 @@ The P4 can send a firmware image over SDIO if the running C6 firmware supports E
 
 The P4 controls C6 reset. The schematic shows no direct P4 connection to C6_BOOT or the C6 programming UART. Keep the test points and JP1 accessible for initial flashing or recovery if the C6 stops responding over SDIO.
 
+See the [native USB-C port and jumper guide](../../../kicad_t-halow/USB.md) for J7–J9 and the six normally disconnected header pins.
+
 ## Carrier USB-C UART
 
 The [carrier](../../../kicad_t-halow/preview.png) has a dedicated USB-C port J5 at the top right. It powers the [CH340C](../C84681-CH340C/) through a [3.3 V regulator](../C82942-ME6211C33M5G-N/). USB data stays on the adapter. Ground is shared. Both power links are open by default.
@@ -42,7 +44,7 @@ JP3 straddles the bottom edge of the UART box below `SHARED GND`. Its upper pad 
 
 JP4 is an optional two-pin header immediately to the right of JP3, wired in parallel. It ships unpopulated. For a removable link, leave JP3 open and fit a vertical 2.54 mm (0.1 inch) header. Pin 1 (square) is USB 5V and pin 2 is VBUS. With power disconnected, fit a shunt to connect the rails or remove it to disconnect them. A soldered JP3 bypasses the shunt.
 
-**With JP3 bridged or a shunt on JP4, use J5 as the only VBUS source.** The connection works in both directions without reverse-current protection. Leave the module’s USB-C port unplugged, disconnect external power from J4 VBUS and keep JP2 open. Verify that the USB source supports the combined adapter, module and charging load.
+**With JP3 bridged or a shunt on JP4, use J5 as the only VBUS source.** The connection works in both directions without reverse-current protection. Keep the J7–J9 VBUS links open, leave the module’s USB-C port unplugged, disconnect external power from J4 VBUS and keep JP2 open. Verify that the USB source supports the combined adapter, module and charging load.
 
 With all power disconnected, bridge the two JP3 pads with solder to enable the feed. Remove the solder with wick and check for an open circuit before reconnecting separate supplies.
 

@@ -1,4 +1,19 @@
-# Fabrication rules for two-layer breakouts
+# Fabrication rules for the breakout boards
+
+## T-HaLow four-layer stack
+
+Revision C extends the top edge by 24 mm. Use nominal 1.6 mm [JLC04161H-3313](https://jlcpcb.com/impedance) and verify the actual materials with the manufacturer. The KiCad stack uses 0.035 mm outer copper, 0.0994 mm 3313 prepreg on each side, 0.0152 mm inner copper and a 1.265 mm core. Dielectric properties in the project are estimates.
+
+| Layer | Function |
+| --- | --- |
+| F.Cu | Components, M.2 fan-out, port connections and ground fill |
+| In1.Cu | Ground fill with VBUS and three switched header routes |
+| In2.Cu | Ground plane for the long USB runs |
+| B.Cu | Native USB pairs, three switched header routes and ground fill |
+
+The long USB runs use 0.20 mm tracks with 0.30 mm nominal edge separation. The spacing changes at the launches and in the High-Speed length adjustment. Check the 90 Ω differential target with JLCPCB using the selected stack, mask and adjacent ground fill. These dimensions have not been impedance certified. Review any width or gap changes in KiCad before fabrication. The generic carrier retains its two-layer construction.
+
+## Common fabrication checks
 
 Use the [JLCPCB capabilities table](https://jlcpcb.com/capabilities/pcb-capabilities) for the production limits below. The last column gives local design choices for these boards. Leave extra space where density permits. A fabrication minimum says little about acceptable current, voltage drop or signal integrity.
 
@@ -38,3 +53,5 @@ JLCPCB gives a finished component-hole tolerance of −0.08 / +0.13 and hole pos
 For equal mask expansion on adjacent pads, the remaining mask bridge is the copper gap minus twice the expansion. At J1, adding 0.05 on each side would reduce the 0.20 bridge to 0.10. Inspect the mask and paste layers independently. Keep ordinary vias outside exposed solder lands and check tenting on both faces.
 
 The [JLCPCB SMT spacing guide](https://jlcpcb.com/help/article/minimum-spacing-for-smd-components) covers placement and rework access between parts. Use the connector drawing for the spacing of pins within J1.
+
+See the [USB routing limits](../../kicad_t-halow/USB.md#kicad-routing-constraints) for per-port skew, length and fan-out allowances.

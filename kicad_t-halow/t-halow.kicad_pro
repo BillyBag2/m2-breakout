@@ -69,7 +69,18 @@
           "thermal_relief_spoke_width": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "width": 0,
+          "gap": 0,
+          "via_gap": 0
+        },
+        {
+          "width": 0.2,
+          "gap": 0.3,
+          "via_gap": 0.5
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -132,7 +143,7 @@
         "track_segment_length": "error",
         "track_width": "error",
         "tracks_crossing": "error",
-        "tuning_profile_track_geometries": "ignore",
+        "tuning_profile_track_geometries": "error",
         "unconnected_items": "error",
         "unresolved_variable": "error",
         "via_dangling": "warning",
@@ -290,6 +301,82 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.3,
+        "diff_pair_via_gap": 0.5,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_HS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "USB 90 ohm",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.3,
+        "diff_pair_via_gap": 0.5,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_FS",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "USB 90 ohm",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.3,
+        "diff_pair_via_gap": 0.5,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_JTAG",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "USB 90 ohm",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.3,
+        "diff_pair_via_gap": 0.5,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "USB_UART",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "USB 90 ohm",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -297,7 +384,40 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB_HS",
+        "pattern": "/HS_P"
+      },
+      {
+        "netclass": "USB_HS",
+        "pattern": "/HS_N"
+      },
+      {
+        "netclass": "USB_FS",
+        "pattern": "/FS_P"
+      },
+      {
+        "netclass": "USB_FS",
+        "pattern": "/FS_N"
+      },
+      {
+        "netclass": "USB_JTAG",
+        "pattern": "/JTAG_P"
+      },
+      {
+        "netclass": "USB_JTAG",
+        "pattern": "/JTAG_N"
+      },
+      {
+        "netclass": "USB_UART",
+        "pattern": "/UART_P"
+      },
+      {
+        "netclass": "USB_UART",
+        "pattern": "/UART_N"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -328,6 +448,33 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "profile_name": "USB 90 ohm",
+        "type": 1,
+        "target_impedance": 90.0,
+        "enable_time_domain_tuning": false,
+        "via_overrides": [],
+        "via_prop_delay": 0,
+        "layer_entries": [
+          {
+            "signal_layer": "F.Cu",
+            "top_reference_layer": "",
+            "bottom_reference_layer": "In1.Cu",
+            "width": 200000,
+            "diff_pair_gap": 300000,
+            "delay": 0
+          },
+          {
+            "signal_layer": "B.Cu",
+            "top_reference_layer": "In2.Cu",
+            "bottom_reference_layer": "",
+            "width": 200000,
+            "diff_pair_gap": 300000,
+            "delay": 0
+          }
+        ]
+      }
+    ]
   }
 }

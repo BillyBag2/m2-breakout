@@ -1,6 +1,6 @@
 # JLCPCB manufacturing notes
 
-Reviewed 1 January 2027 for [the T-HaLow breakout](../../kicad_t-halow/) and [the generic B-key breakout](../../kicad_project/). Dimensions are in millimetres. The recommendations assume two-layer FR-4, 1.6 mm finished thickness, 1 oz copper, green solder mask, white legend and a routed outline.
+Reviewed 1 January 2027 for [the T-HaLow breakout](../../kicad_t-halow/) and [the generic B-key breakout](../../kicad_project/). Dimensions are in millimetres. The generic carrier uses two layers. T-HaLow revision C uses a [four-layer stack](fabrication.md#t-halow-four-layer-stack). Both target nominal 1.6 mm FR-4, green mask and white legend.
 
 **Both designs now meet the checked legend dimensions.** The [board audit](audit.md) records the fixes and current KiCad constraints. Before ordering, confirm the J1 locating hole, module support and supplier tooling placement in the [assembly checklist](assembly.md).
 

@@ -2,7 +2,7 @@
 
 ## Service selection
 
-For ten boards, start with **Economic PCBA, single boards, top-side placement**, two-layer 1.6 mm FR-4 and green mask. The 76.16 × 111 mm board falls within the [published Economic assembly options](https://jlcpcb.com/capabilities/pcb-assembly-capabilities). Check lead-free HASL and ENIG quotes. ENIG gives a flat finish for the 0.50 mm socket pitch. Verify part eligibility and available finishes at checkout.
+For ten boards, start with **Economic PCBA, single boards, top-side placement**, four-layer 1.6 mm FR-4 ([stack details](fabrication.md#t-halow-four-layer-stack)) and green mask. The 76.16 × 135 mm board falls within the [published Economic assembly options](https://jlcpcb.com/capabilities/pcb-assembly-capabilities). Check lead-free HASL and ENIG quotes. ENIG gives a flat finish for the 0.50 mm socket pitch. Verify part eligibility and available finishes at checkout.
 
 ## Tooling and component fit
 
@@ -13,8 +13,8 @@ For ten boards, start with **Economic PCBA, single boards, top-side placement**,
 
 ## File checks
 
-1. Run the [board checks](audit.md) and inspect the final 1:1 silkscreen. Review copper, mask, paste and both drill files in a Gerber viewer. Check a single closed outline and verify that H1 and both socket locators land correctly.
+1. Run the [board checks](audit.md) and inspect the final 1:1 silkscreen. Review copper, mask, paste and both drill files in a Gerber viewer. Confirm all four copper layers are present. Check a single closed outline and verify that H1 and both socket locators land correctly.
 2. Export Gerbers and metric Excellon drills using one origin. [JLCPCB’s KiCad guide](https://jlcpcb.com/help/article/how-to-generate-gerber-and-drill-files-in-kicad-9) illustrates absolute coordinates. The [existing T-HaLow package](../../kicad_t-halow/jlcpcb/) uses the lower-left plot origin for Gerbers, drills and placement. Keep all three aligned.
-3. Upload the fabrication ZIP, then the one-board BOM and CPL separately. Follow [JLCPCB’s KiCad 10 BOM and placement guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad). Confirm 15 designators and ten distinct LCSC numbers. Exclude H1, JP2, JP3 and JP4.
-4. Verify centres against the actual holes and paste. The four strips use the midpoint between end pads. Their KiCad origins are at pin 1. Check 68 header drills (including the two unpopulated JP4 holes) and 116 distinct paste positions, including the two mounting tabs. Confirm rotation in the assembly preview. J1 opens toward H1, the small peg sits left, and only J6 has header pin 1 at the bottom. Check [J5 and IC orientations](../../kicad_t-halow/jlcpcb/README.md#export-notes).
-5. Check the [assembly preview and parts selection](https://jlcpcb.com/help/article/common-pcba-after-sales-issues-and-faq) before approving the order. A fabrication check cannot establish high-speed USB or RMII performance. The module USB lines go to opposite headers.
+3. Upload the fabrication ZIP, then the one-board BOM and CPL separately. Follow [JLCPCB’s KiCad 10 BOM and placement guide](https://jlcpcb.com/help/article/how-to-generate-the-bom-and-centroid-file-from-kicad). Confirm 24 designators and ten distinct LCSC numbers. Exclude H1 and JP2–JP16.
+4. Verify centres against the actual holes and paste. The four strips use the midpoint between end pads. Their KiCad origins are at pin 1. Check 74 header drills (including eight unpopulated holes at JP4, JP8, JP12 and JP16) and 164 distinct paste positions, including the two mounting tabs. Confirm rotation in the assembly preview. J1 opens toward H1, the small peg sits left, and only J6 has header pin 1 at the bottom. Check [J5 and IC orientations](../../kicad_t-halow/jlcpcb/README.md#export-notes).
+5. Check the [assembly preview and parts selection](https://jlcpcb.com/help/article/common-pcba-after-sales-issues-and-faq) before approving the order. A fabrication check cannot establish high-speed USB or RMII performance. The native USB pairs go to J7–J9. Leave the six branch links open for USB.
