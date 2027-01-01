@@ -19,6 +19,25 @@ The P4 can send a firmware image over SDIO if the running C6 firmware supports E
 
 The P4 controls C6 reset. The schematic shows no direct P4 connection to C6_BOOT or the C6 programming UART. Keep the test points and JP1 accessible for initial flashing or recovery if the C6 stops responding over SDIO.
 
+## Carrier USB-C UART
+
+The [carrier](../../../kicad_t-halow/preview.png) has a dedicated USB-C port J5 at the top right. It powers the [CH340C](../C84681-CH340C/) through a [3.3 V regulator](../C82942-ME6211C33M5G-N/). Its USB data and supply rails are separate from the M.2 signals. Ground is shared.
+
+Use a straight 2.54 mm cable between J6 and the module’s JP1 pins 10–13. The two rows run in the same order. The PCB already crosses TX and RX through 1 kΩ series resistors. With the title upright, the top pin on J6 is RX.
+
+| Carrier J6 | Module JP1 | Function |
+| --- | --- | --- |
+| 4 RX | 13 C6_TX | From C6 to USB |
+| 3 TX | 12 C6_RX | From USB to C6 |
+| 2 3V3 | 11 VDD3V3 | Optional power via JP2 |
+| 1 GND (square pad) | 10 GND | Common return |
+
+**Leave JP2 open for normal use.** Power the module separately and use a USB data cable at J5. With JP2 open, J6 pin 2 can still be live from the module through the cable. The link disconnects only the adapter supply. Avoid driving an unpowered target through the UART.
+
+To supply a small 3.3 V load, disconnect power and bridge the two exposed pads marked `3V3 LINK` with solder. Remove the bridge with solder wick to reopen it. There is no reverse-current blocking. Never bridge two active supplies. The regulator’s available current depends on USB power and heat dissipation. Operation of the entire T-HaLow board from this link has not been verified.
+
+The adapter has no automatic boot or reset control. For recovery, use the test points below.
+
 ## C6 serial recovery
 
 | Access point | Signal | Connection |
