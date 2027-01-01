@@ -7,3 +7,11 @@
 * After layout edits, refill zones and run KiCad ERC and PCB DRC with schematic parity. Inspect the preview and check that the pinout still matches the pads.
 * Keep manufacturing files consistent with the design. Follow the [JLCPCB export notes](kicad_t-halow/jlcpcb/README.md), including header centroid corrections, and compare the CPL against the exported paste and drill coordinates.
 * Use asterisks for Markdown lists. Keep component datasheets under `docs/datasheets/<LCSC>-<MPN>/` with a short README.
+
+## JLCPCB checks for both projects
+
+* Follow [the fabrication guide](docs/jlcpcb/fabrication.md) for the two-layer, 1 oz process. Keep the project rules and matching `.kicad_dru` files together. Check any proposed exceptions against the actual board options.
+* Use at least 1.00 mm legend height, 0.15 mm strokes and 0.15 mm pad-to-silk clearance. Inspect pin 1 marks, footprint outlines and plotted text after solder mask subtraction. KiCad’s text rule misses thin graphic lines.
+* Use the shared [Breakout footprints](libraries/README.md) through each project’s `fp-lib-table`. Stock connector footprints can restore 0.12 mm lines. Check both boards after changing a shared footprint.
+* Keep component drill spacing and plated annulus checks separate from via rules. Check the part drawing before changing locating holes. H1 and J1 holes are not assembly tooling holes.
+* Check the assembled module leaves the labels and J4 accessible. Review the supplier's tooling placement before approving production. Record the state of any open fit checks in [the audit](docs/jlcpcb/audit.md).
